@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://mkrincloud.github.io/karma-beauty-salon/"><meta property="og:image" content="https://mkrincloud.github.io/karma-beauty-salon/photos/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Karma Beauty Salon","telephone":"+977-9804949133","url":"https://mkrincloud.github.io/karma-beauty-salon/","image":"https://mkrincloud.github.io/karma-beauty-salon/photos/share.jpg","address":{"@type":"PostalAddress","streetAddress":"Sewaro Complex, Beldangi Road, Damak-5","addressLocality":"Damak","addressRegion":"Koshi Province","postalCode":"57217","addressCountry":"NP"},"geo":{"@type":"GeoCoordinates","latitude":26.6617367,"longitude":87.6974216},"hasMap":"https://www.google.com/maps?cid=12355599314267702036","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"},"sameAs":["https://www.instagram.com/karmabeautysalon2080/","https://www.tiktok.com/@karmabeautysalon3","https://www.facebook.com/karmabeautysalon123"]}</script>
 <meta name="theme-color" content="#1c3a1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%2228 4 720 720%22%3E%3Crect x=%2228%22 y=%224%22 width=%22720%22 height=%22720%22 rx=%22120%22 fill=%22%231c3a1a%22/%3E%3Cpath fill=%22none%22 stroke=%22%23f6c6d2%22 stroke-width=%2254.5%22 d=%22M388 84.5l69.5 69.5-69.5 69.5-69.5-69.5zM248.5 224l69.5 69.5-69.5 69.5-69.5-69.5zM527.5 224l69.5 69.5-69.5 69.5-69.5-69.5zM248.5 363.5l69.5 69.5-69.5 69.5-69.5-69.5zM527.5 363.5l69.5 69.5-69.5 69.5-69.5-69.5zM388 503l69.5 69.5-69.5 69.5-69.5-69.5zM388 224l69.5 69.5-69.5 69.5-69.5-69.5zM318 293.5l69.5 69.5-69.5 69.5-69.5-69.5zM457.5 293.5l69.5 69.5-69.5 69.5-69.5-69.5zM388 363.5l69.5 69.5-69.5 69.5-69.5-69.5z%22/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&family=Mukta:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
 /* Phone styles come first. Wider screens are added in the @media (min-width) parts. */
@@ -137,12 +138,14 @@ blockquote{margin:0;padding:16px 0 0;border-top:2px solid var(--gold)}blockquote
 label{display:grid;gap:6px;font-weight:600;font-size:16px}label.full{grid-column:1/-1}
 input,select{width:100%;height:52px;padding:0 12px;border:1px solid var(--green);border-radius:0;background:#fff;color:var(--ink);font:17px var(--font)}
 #msg{padding:16px 0;border-block:1px solid #b9798a;font-size:18px}
-.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.acts button,.acts .full{grid-column:1/-1}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}#igbox{display:grid;gap:12px;padding:16px;background:#fff;border-top:3px solid var(--gold)}#igbox p{max-width:none}#need{color:#8a0f35;font-size:15px}#name[aria-invalid]{border:2px solid #8a0f35}.with{margin-bottom:8px;font-weight:600}#igbox{margin-top:12px}.tip{max-width:none;font-size:15px;line-height:1.45}.tip button{display:block;min-height:44px;padding:0;border:0;background:none;color:var(--green);font-weight:600;font-size:16px;font-family:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 @media(min-width:900px){#book .in{padding-top:var(--gap)}.fields{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}label.full{grid-column:auto}.acts{gap:12px 24px}}
 </style>
 <section id="book"><div class="in split"><div class="intro"><h2>Book a visit</h2><p class="soft">Choose a service and time, then send us the message. We'll reply to confirm.</p></div>
-<form id="f"><div class="fields"><label class="full">Service<select id="service"></select></label><label>Day<input id="day" type="date"></label><label>Time<select id="time"></select></label><label class="full">Your name<input id="name" autocomplete="name"></label></div>
-<p id="msg"></p><div class="acts"><a class="btn full" id="wa" href="https://wa.me/9779804949133">Send on WhatsApp</a><a class="btn line" href="https://m.me/karmabeautysalon123">Messenger</a><a class="btn line" id="sms" href="sms:+9779804949133">SMS</a><button class="btn line" type="submit" id="copy" aria-live="polite">Copy message</button></div></form></div></section></main>
+<form id="f"><div class="fields"><label class="full">Service<select id="service"></select></label><label>Day<input id="day" type="date"></label><label>Time<select id="time"></select></label><label class="full">Your name<input id="name" autocomplete="name" aria-describedby="need"><span id="need" role="alert" hidden>Write your name so we know who is coming.</span></label></div>
+<p id="msg"></p><div><p class="with">Send your message with</p><div class="acts"><a class="btn" id="wa" href="https://wa.me/9779804949133">WhatsApp</a><a class="btn line" id="ms" href="https://m.me/karmabeautysalon123">Messenger</a><button class="btn line" id="ig" type="button" aria-expanded="false" aria-controls="igbox">Instagram</button><a class="btn line" id="sms" href="sms:+9779804949133">SMS</a></div>
+<div id="igbox" role="status" hidden><p><b id="igt">Message copied</b><br><span>In the Instagram chat, press and hold the box, choose Paste, then send.</span></p><a class="btn" id="igo" href="https://ig.me/m/karmabeautysalon2080">Open Instagram</a></div></div>
+<p class="tip"><span>WhatsApp, Messenger and SMS open with your message filled in. Just press send.</span><button type="submit" id="copy" aria-live="polite">Copy message</button></p></form></div></section></main>
 
 <style>
 footer{position:relative;margin-top:58px;border-top:5px solid var(--gold);color:#fff}footer a{color:#fff}
@@ -155,6 +158,8 @@ footer .in{padding-top:84px;padding-bottom:20px}
 .cols h3{margin-bottom:6px;font:400 22px/1.2 var(--head);color:var(--gold)}
 .cols ul{list-style:none;margin:0;padding:0}.cols li a{display:flex;align-items:center;min-height:44px;text-decoration:none}.cols li a:hover{text-decoration:underline;text-underline-offset:4px}
 .end{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:24px;padding-top:8px;border-top:1px solid #4d6b4b;font-size:clamp(13px,3.9vw,15px);color:#dfe8dd;white-space:nowrap}
+.see{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+#big{width:min(620px,calc(100% - 24px));padding:0;border:0;border-top:5px solid var(--gold);background:#fff}#big::backdrop{background:#0c1a0bd9}#big img{max-height:70vh;max-height:70svh;object-fit:contain;background:var(--wash)}#big p{padding:14px 18px;font-weight:600}#big .btn{width:100%}
 #bar{position:fixed;inset:auto 0 0;z-index:6;display:grid;grid-template-columns:1fr 1fr 1fr;height:var(--bar);background:#fff;border-top:1px solid var(--line)}
 #bar a{display:flex;align-items:center;justify-content:center;font-weight:600;text-decoration:none}#bar a+a{border-left:1px solid var(--line)}#bar a:last-child{background:var(--green);color:#fff}
 @media(min-width:900px){#bar{display:none}.sign h2{font-size:54px}.sign .tel{font-size:46px;min-height:68px}.cols{grid-template-columns:1.5fr 1fr 1fr 1fr;gap:24px;margin-top:48px;padding-top:40px}.end{margin-top:40px}}
@@ -166,6 +171,7 @@ footer .in{padding-top:84px;padding-bottom:20px}
 <div><h3>Explore</h3><ul><li><a href="#services">Services</a></li><li><a href="#work">Recent work</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#classes">Barber class</a></li></ul></div>
 <div><h3>Follow us</h3><ul><li><a href="https://www.instagram.com/karmabeautysalon2080/">Instagram</a></li><li><a href="https://www.tiktok.com/@karmabeautysalon3">TikTok</a></li><li><a href="https://www.facebook.com/karmabeautysalon123">Facebook</a></li><li><a href="https://wa.me/9779804949133">WhatsApp</a></li></ul></div></div>
 <div class="end"><span>© <span id="yr">2027</span> Karma Beauty Salon</span><a class="link" href="#top">Back to top</a></div></div></footer>
+<dialog id="big"><img alt=""><p></p><button type="button" class="btn">Close</button></dialog>
 <div id="bar"><a href="tel:+9779804949133">Call</a><a href="https://m.me/karmabeautysalon123">Message</a><a href="#book">Book</a></div>
 
 <script>
@@ -265,9 +271,14 @@ const NE={
  "Day":"मिति",
  "Time":"समय",
  "Your name":"तपाईंको नाम",
- "Send on WhatsApp":"ह्वाट्सएपमा पठाउनुहोस्",
+ "Send your message with":"सन्देश यहाँबाट पठाउनुहोस्",
  "Messenger":"मेसेन्जर",
  "SMS":"एसएमएस",
+ "In the Instagram chat, press and hold the box, choose Paste, then send.":"इन्स्टाग्रामको च्याट खुलेपछि बाकसमा थिचिराखेर पेस्ट गर्नुहोस्, अनि पठाउनुहोस्।",
+ "Close":"बन्द गर्नुहोस्",
+ "Open Instagram":"इन्स्टाग्राम खोल्नुहोस्",
+ "Write your name so we know who is coming.":"को आउँदै हुनुहुन्छ भनेर थाहा पाउन आफ्नो नाम लेख्नुहोस्।",
+ "WhatsApp, Messenger and SMS open with your message filled in. Just press send.":"ह्वाट्सएप, मेसेन्जर र एसएमएसमा सन्देश आफैँ भरिएर आउँछ। पठाउने बटन मात्र थिच्नुहोस्।",
  "Copy message":"सन्देश कपी गर्नुहोस्",
  "Message copied":"सन्देश कपी भयो",
  "Text selected, now copy it":"सन्देश छानिएको छ, अब कपी गर्नुहोस्",
@@ -292,7 +303,10 @@ const NE={
 
 const $=i=>document.getElementById(i),all=(s,f)=>document.querySelectorAll(s).forEach(f);
 $('list').innerHTML=Object.entries(SERVICES).map(([g,l],i)=>`<details><summary><img src="${GROUP_PHOTOS[i]}" alt=""><span>${g}</span></summary><ul>${l.map(([n,p])=>`<li>${n}${p?`<b>${p}</b>`:''}</li>`).join('')}</ul></details>`).join('');
-$('pics').innerHTML=PHOTOS.map(([n,s,a])=>`<figure><img src="${s}" alt="${a}"><figcaption>${n}</figcaption></figure>`).join('');
+$('pics').innerHTML=PHOTOS.map(([n,s,a])=>`<figure><button type="button" class="see" aria-haspopup="dialog"><img src="${s}" alt="${a}"></button><figcaption>${n}</figcaption></figure>`).join('');
+// Tap a photo to see it bigger
+const big=$('big');all('.see',b=>b.addEventListener('click',()=>{const i=b.firstChild;big.children[0].src=i.src;big.children[0].alt=i.alt;big.children[1].textContent=b.nextSibling.textContent;big.showModal()}));
+big.addEventListener('click',e=>{if(e.target===big||e.target===big.lastElementChild)big.close()});
 // On a computer every service list is open
 const wide=matchMedia('(min-width:900px)'),lists=()=>all('#list details',(d,i)=>{d.open=wide.matches;d.firstChild.tabIndex=wide.matches?-1:0});
 lists();wide.addEventListener('change',lists);
@@ -330,9 +344,20 @@ function times(){const was=$('time').value,n=np(),from=$('day').value===iso(n)?M
 const text=()=>{const s=$('service').value,v=$('day').value,n=$('name').value.trim(),d=v&&new Date(v+'T00:00Z'),h=hour(+$('time').value||OPENS);
  if(ne)return (n?`नमस्ते, म ${n}। `:'नमस्ते। ')+(s==='Barber class'?'बार्बर तालिम कहिलेदेखि सुरु हुन्छ र शुल्क कति लाग्छ? कृपया जानकारी दिनुहोला।':`मलाई ${d?`${DAY(1)[d.getUTCDay()]}, ${MON(1)[d.getUTCMonth()]} ${dg(d.getUTCDate())}, ${h}`:'मिल्ने कुनै दिन'} ${tr(s).replace(/बाट्ने$/,'बाट्न')}का लागि समय चाहिएको थियो। कृपया मूल्य बताइदिनुहोला र समय पक्का गरिदिनुहोला।`);
  return `Namaste${n?`, this is ${n}`:''}. `+(s==='Barber class'?'When does the next barber class start, and what is the fee?':`I would like to book: ${s}, ${d?`on ${DAY(0)[d.getUTCDay()]} ${d.getUTCDate()} ${MON(0)[d.getUTCMonth()]}`:'on a day that suits you'} at ${h}. Please tell me the price and confirm the time.`)};
-const show=()=>{$('msg').textContent=text();$('wa').href='https://wa.me/9779804949133?text='+encodeURIComponent(text());$('sms').href='sms:+9779804949133?body='+encodeURIComponent(text());$('copy').textContent=tr('Copy message')};
+const show=()=>{$('msg').textContent=text();$('wa').href='https://wa.me/9779804949133?text='+encodeURIComponent(text());$('ms').href='https://m.me/karmabeautysalon123?text='+encodeURIComponent(text());$('sms').href='sms:+9779804949133?body='+encodeURIComponent(text());$('copy').textContent=tr('Copy message')};
 $('day').addEventListener('change',times);
 $('f').addEventListener('input',show);$('f').addEventListener('change',show);
+const closeIg=()=>{$('igbox').hidden=true;$('ig').setAttribute('aria-expanded','false')};
+$('f').addEventListener('input',closeIg);$('lang').addEventListener('click',closeIg);
+// A name is needed before sending. Messenger also gets a copy of the message, in case its box opens empty.
+for(const i of['wa','ms','ig','sms'])$(i).addEventListener('click',async e=>{
+ closeIg();
+ if(!$('name').value.trim()){e.preventDefault();$('need').hidden=false;$('name').setAttribute('aria-invalid','true');$('name').focus();return}
+ if(i==='ms')try{navigator.clipboard.writeText(text()).catch(()=>{})}catch{}
+ // Instagram links cannot carry a message, so copy it and show the one step that is left
+ if(i==='ig'){let ok=true;try{await navigator.clipboard.writeText(text())}catch{ok=false;const s=document.createRange();s.selectNodeContents($('msg'));getSelection().removeAllRanges();getSelection().addRange(s)}
+  $('igt').textContent=tr(ok?'Message copied':'Text selected, now copy it');$('igbox').hidden=false;$('ig').setAttribute('aria-expanded','true');$('igbox').scrollIntoView({block:'nearest'})}});
+$('name').addEventListener('input',()=>{$('need').hidden=true;$('name').removeAttribute('aria-invalid')});
 $('f').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(text());$('copy').textContent=tr('Message copied')}catch{const r=document.createRange();r.selectNodeContents($('msg'));getSelection().removeAllRanges();getSelection().addRange(r);$('copy').textContent=tr('Text selected, now copy it')}};
 
 // ---------- English / Nepali ----------
